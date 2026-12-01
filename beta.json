@@ -1,19 +1,19 @@
 {
-  "version": "0.53.1",
-  "date": "2026-12-01T00:26:54.946Z",
+  "version": "0.53.2",
+  "date": "2026-12-01T00:31:50.983Z",
   "notes": "Opens normally after download",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.1/StageWay-0.53.1-arm64.zip",
-      "sha256": "4cf37e9256d2e3d4feb8eca9a183f247e733c913cbb50a9084524cb168e8e8d6",
-      "sig": "/3LVFCCp9Yt9ubrFdsTbuarDoxivb07TMsEMFPZrq1fs0cq4yGo7GKlDvolmNd7Dglbutl3rvSsxsLzGA2/8Dg==",
-      "size": 189997531
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.2/StageWay-0.53.2-arm64.zip",
+      "sha256": "4828d4070f8811f9a90452c295b57dbfdf04614b6b74e01c8f481b02719b10fa",
+      "sig": "gMFdz0DUr6hOZF1dGORrYSFzsJega/Fq7B0mI2pU3sHDXKSojull1eHgYmTs23lmVeGDQWuO0R198l6hNlr4Aw==",
+      "size": 189997518
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.1/StageWay-0.53.1-x64.zip",
-      "sha256": "a6cada187e1f6f2b9f598060ced12030d512a0399a97925db66213fab9e25c91",
-      "sig": "cWn09stS4znxaxF29/umrDq+gkblXfke4EYe6d6TmJwVoD+V7HAh1VDhRjEOLqESMwtAW2sK1saTJrY9yQxGCA==",
-      "size": 197202204
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.2/StageWay-0.53.2-x64.zip",
+      "sha256": "aeeff55cfd0e690461702d1a31789e427a35d1329cef57acf9898506b8f83695",
+      "sig": "2YVIHonRaZBkmbNPObtJMmOYRo99911cZuHcHQsi0M46tdaiSxgpAhV4fVZIuc9STJ9LUZrRIyLmSPKQGlpZDQ==",
+      "size": 197202182
     }
   }
 }
