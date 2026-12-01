@@ -1,0 +1,19 @@
+{
+  "version": "0.53.0",
+  "date": "2026-12-01T00:12:37.538Z",
+  "notes": "First StageWay release",
+  "files": {
+    "arm64": {
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.0/StageWay-0.53.0-arm64.zip",
+      "sha256": "373315b5abc383aceb45737d4a2b5b91a5fe1b5c873a0122c335761cf93c333e",
+      "sig": "wnv1+O1uKdvFhtT3Q3ojPHzB50Ul3YymrmFEd32ng2zPkZYaFgKF1gjRYWczPWs//pH8eKcxkOWqbvXnCgEPAQ==",
+      "size": 191874084
+    },
+    "x64": {
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.0/StageWay-0.53.0-x64.zip",
+      "sha256": "a479c3a3751ba5d0b5ddf42c8c9f49c3a4dd8b6d499dc323177bad7def61ed25",
+      "sig": "6m8WSMSKJA43rSdaqhQlet3KUp6tR5RmsZll/0Su57L+XWs8cq9+91RnXrlwodfCTikukaAhKopN5kGnb0njCQ==",
+      "size": 195925410
+    }
+  }
+}
