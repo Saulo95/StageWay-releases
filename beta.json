@@ -1,19 +1,19 @@
 {
-  "version": "0.53.3",
-  "date": "2026-12-02T22:18:27.248Z",
-  "notes": "Crash recovery and earlier versions",
+  "version": "0.53.4",
+  "date": "2026-12-04T05:11:14.710Z",
+  "notes": "Phone remote with QR connect, song section buttons and stage messages; two-language Bible layouts and easier layout designer; free AI backgrounds (Cloudflare); iPhone screen via window capture; screens on/off light; crash recovery fixes",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.3/StageWay-0.53.3-arm64.zip",
-      "sha256": "f015dd03975965bf36bf551e5a1b6f23aa25ee62745b15d8e5afc11585e6a3ad",
-      "sig": "JYcxHILxBQ5oGF5NDugkNbrFLOvSQBB/M2caRsirtyF+uP+oFa16xuH2tMBmcDRQ1IgsZAOl46bvyb9qxFC2BA==",
-      "size": 189999709
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.4/StageWay-0.53.4-arm64.zip",
+      "sha256": "85faa384ac3bc1968c4d96b1cc97ae59b8199b9d202d588da920339c1dea2e4e",
+      "sig": "8HEXlkq9+hEw/+DA7d4ZcQQFTczyEiOVoF66m950guAIK1UmNagYWg9Ctta/CkhFaKhRSC0MrVbEsM2DeQy2Bg==",
+      "size": 190149125
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.3/StageWay-0.53.3-x64.zip",
-      "sha256": "10ec824a655ca43e4b2a6ea50affe86dd31f88238b0e9910f413c364f2a21cf9",
-      "sig": "ZluiZWBBPUPqfGOGWeXn2HrB0PNF31Ul73Eeuoj75xXxru9Ae1porxFXPNOH48juR+u7DuMIbDcBndGakmAxDg==",
-      "size": 197204381
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.4/StageWay-0.53.4-x64.zip",
+      "sha256": "da5c8256e2513e678840157fcb413625a9fb5bfd8dd4e9026471b785f660f132",
+      "sig": "k7YP61cG7ZPFRg5O1iSsCmnBum+pj2YRUhiLTLS/xX9FrAqnCWP6S+prqWulkKoWinFtp2KFINHeS8ZWWm+CAQ==",
+      "size": 197353793
     }
   }
 }
