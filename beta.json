@@ -1,19 +1,19 @@
 {
-  "version": "0.53.5",
-  "date": "2026-12-05T16:53:51.004Z",
-  "notes": "New menu with templates; universal media bin; Bible page with queue; PowerPoint import; Google Drive library folders + Sync; Planning Center fills announcements; separate Songs/Pictures/Bible layouts; phone remote; safer deletes; sound follows the Mac",
+  "version": "0.53.7",
+  "date": "2026-12-05T20:16:45.598Z",
+  "notes": "Backgrounds tab with previews, backgrounds stay up through every song, song backgrounds",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.5/StageWay-0.53.5-arm64.zip",
-      "sha256": "d5fc408633ef214c4c9a8c44cd06de20af12615364a9504ae9e80ec08ca1727d",
-      "sig": "cSi43t9s9FtntiQkWNDAJaGGLLPn3+bRMKAq2WuOmFhgxXA6nXrp4sYJ4pvtMG8TTL76n6tCjsq/cnkgihD7Bw==",
-      "size": 190175965
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.7/StageWay-0.53.7-arm64.zip",
+      "sha256": "48c588ffcabf1682121f4d5acddf9895949de1ad2bd4683fae6a48f510c18ed5",
+      "sig": "W/qMBzJgNbnrEE4TF9q3fBQyb9yQfhnqfXVvwGFXpVGQbDdeFJUpdrW2CcmjwR0MSsRvL0G5kpySnSrNYHvODA==",
+      "size": 190177214
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.5/StageWay-0.53.5-x64.zip",
-      "sha256": "99c59fd1b1f070e890987cfa74b34ac22cf6943548d861f91f07437770929e53",
-      "sig": "x+1C31N4klvo5zFzRmnuhtLh6h+UaIL2W4QLMGOaMfwLiS+N7K8/cI8cJoGWwmonhqqAL4zi2DQ+fOEBaoS6CQ==",
-      "size": 197380619
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.7/StageWay-0.53.7-x64.zip",
+      "sha256": "7450a05a15e3e587f39b027dc3b4dc95608f1cc07bd51acc8e72af6a847b87a3",
+      "sig": "IGiNipsBWxfZyiIX4jLDKu07DCie46LE8n37+nMSJfds2dd35HU78R2pav5acWxL0zRUToLoUm1Il9QGT7IuAw==",
+      "size": 197381881
     }
   }
 }
