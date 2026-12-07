@@ -1,19 +1,19 @@
 {
-  "version": "0.53.10",
-  "date": "2026-12-07T02:49:29.792Z",
-  "notes": "Added optional Slack integration with personal account sign-in, channel selection, a resizeable panel, unread notifications, message replies, secure cred storage, advanced bot support, faster message refresh",
+  "version": "0.53.11",
+  "date": "2026-12-07T04:07:23.929Z",
+  "notes": "Redesigned Graphite interface with customizable colors, playlist header colors, library favorites, searchable song lists, combined Assistant and Search panel, performance optimizations, performance monitor, improved Creator, browser sharing, camera tracking, streaming reliability, and fullscreen YouTube browsing.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.10/StageWay-0.53.10-arm64.zip",
-      "sha256": "9c33cc10bb42dacb9fd4dbdf49a3a8c9a725e9f7d4dc2bdb12e40b58cdd3a6df",
-      "sig": "p65fTPVkjs/DLTx2Tp8aAGrGLzNyZ+r0mCgLlhUaWP/zRWmO9JjS1DGaRUmv1EZBIPf6Q8dsWcVXx8N19AAAAA==",
-      "size": 190200232
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.11/StageWay-0.53.11-arm64.zip",
+      "sha256": "ac3c5d2e70cfb1fdd4e6f6abf0d9b9fe3c08a0a1b2bb4a7e21830601287bf01b",
+      "sig": "qJIXJs/RxevQseTQrBDuOFsLKbKP3w18ERLlAJQK22ie/NqS0oUp9uEika6fokET6U0jS/JYAd+der2zb0+WDg==",
+      "size": 190210418
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.10/StageWay-0.53.10-x64.zip",
-      "sha256": "f8d70c721cbac10332019fae0f9a0b679636d4ae295857bc80839531c929aea2",
-      "sig": "DMGhD4y0Mtcls6NbRLNpXdswik4174IRsbo0Sc/2MW8WXU8/MMwCv/hB3OGTS+V7Mvr9H5KpX6HilUi3NEitBg==",
-      "size": 197404899
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.11/StageWay-0.53.11-x64.zip",
+      "sha256": "58051a9ee3da98de5f01f1b22b565c9cd311faafe427840325b5216ee293b2ec",
+      "sig": "Rz258pBk9sAvt/H0KfES8rEwxtfYX4mRoj6hyvpBlGyNvkHNA69u47HTHselm3MPVpESJsVFrned1rkT6BuyBg==",
+      "size": 197415086
     }
   }
 }
