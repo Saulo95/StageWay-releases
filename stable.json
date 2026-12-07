@@ -1,19 +1,19 @@
 {
-  "version": "0.53.9",
-  "date": "2026-12-06T23:06:33.665Z",
-  "notes": "Simplified the main toolbar with permanent tools, prevented toolbar overflow, redesigned the Layout editor with saved layout previews and panels. Improved Media player styling",
+  "version": "0.53.10",
+  "date": "2026-12-07T02:49:29.792Z",
+  "notes": "Added optional Slack integration with personal account sign-in, channel selection, a resizeable panel, unread notifications, message replies, secure cred storage, advanced bot support, faster message refresh",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.9/StageWay-0.53.9-arm64.zip",
-      "sha256": "a9ba7fcb8a9523c0aad0e4ed7c7156562faa152f80d12c33d28ad785d4b601d8",
-      "sig": "0p8MXQdmYkfYP6wHjt145FTUzKtTe572iaqjOax9L8pcqP5/HD421cQm2mb0kx/nRO8/yLuFA4EFcrl6mnpgBQ==",
-      "size": 190187406
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.10/StageWay-0.53.10-arm64.zip",
+      "sha256": "9c33cc10bb42dacb9fd4dbdf49a3a8c9a725e9f7d4dc2bdb12e40b58cdd3a6df",
+      "sig": "p65fTPVkjs/DLTx2Tp8aAGrGLzNyZ+r0mCgLlhUaWP/zRWmO9JjS1DGaRUmv1EZBIPf6Q8dsWcVXx8N19AAAAA==",
+      "size": 190200232
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.9/StageWay-0.53.9-x64.zip",
-      "sha256": "a512d55ec310ecb41b08ae1009811758cb132f90119aeda910ab245abd7a24b8",
-      "sig": "wUU4v2JhJOs9A7IZtn64U1UjPobj9oDnH2vn4yCSTU2LXmpch5SuShzDFz/XLs3hlqtpw5ALuFj/D1bo3iFyCA==",
-      "size": 197392071
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.10/StageWay-0.53.10-x64.zip",
+      "sha256": "f8d70c721cbac10332019fae0f9a0b679636d4ae295857bc80839531c929aea2",
+      "sig": "DMGhD4y0Mtcls6NbRLNpXdswik4174IRsbo0Sc/2MW8WXU8/MMwCv/hB3OGTS+V7Mvr9H5KpX6HilUi3NEitBg==",
+      "size": 197404899
     }
   }
 }
