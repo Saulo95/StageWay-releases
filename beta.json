@@ -1,19 +1,19 @@
 {
-  "version": "0.53.12",
-  "date": "2026-12-07T05:26:50.683Z",
-  "notes": "Modified preacher mode layout",
+  "version": "0.53.13",
+  "date": "2026-12-08T05:39:52.176Z",
+  "notes": "Bibles: import your church's licensed Bibles (CEB, NIV, NVI, Reina-Valera 1960 and more) from the publisher's .zip or HTML files with + Add a Bible at the top of the Bible window. Imported Bibles work offline and become the default, and Bible Gateway no longer opens. Preaching mode: verses go into the sermon as slides, and a Version on screen panel switches a verse to another version while it's showing. Bible window: Add to playlist without queueing, verses gather together in one Scripture item, and Copy lets you paste verses into any playlist item with Cmd+V (right-click a slide or item works too).",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.12/StageWay-0.53.12-arm64.zip",
-      "sha256": "96b7b28ad29fca861fecb6d04c7590b7e4efb8c221abfed3dae2766f22da70aa",
-      "sig": "Ep7Bgn61hdqXcMspbFieOdbNVWMdrHrHXO3saG1DwWGlf41XQVA5vbSbpoEvjFb8GF61YW8/9EG/7pY+KTbaBQ==",
-      "size": 190232314
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.13/StageWay-0.53.13-arm64.zip",
+      "sha256": "51a27286c9dcae35076cecfc64d21bdbd7f891e921f5b2cce4418bb0489735c6",
+      "sig": "79kkvbLehGv/MymijJvJsYc2LiKITjDsw1bRvBwYVS9WdKv2G1tswiCkXktM+ppKkMMWo9lTeNpfwqjxPSoHDQ==",
+      "size": 190262534
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.12/StageWay-0.53.12-x64.zip",
-      "sha256": "31c667710f6aa69e7cea94a508e09d4c19a0906d3ed18d6d0ea3f68a1d86e201",
-      "sig": "c8jEQZE18PaIXTw6eqmJ2nJubfr5y/YTq4IJy9R36X+r1ulVxf4UEyj5teyFcrkDJwtRZyUcJNI6RgYtSJrdDQ==",
-      "size": 197436976
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.13/StageWay-0.53.13-x64.zip",
+      "sha256": "4d060bcf09a30f321462f533dec8ef6850d65c105f071c8f7aaba7b0de78c802",
+      "sig": "HZ8fDahRZfIpv9Frp8Ssy13EywdADCGjp3w1sZQAganQ+fXOCHNXZ9rF9Sqrx5fNrTFsps9ey1fxuWNbbtnNCg==",
+      "size": 197467193
     }
   }
 }
