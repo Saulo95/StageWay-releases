@@ -1,19 +1,19 @@
 {
-  "version": "0.53.14",
-  "date": "2026-12-08T23:41:36.046Z",
-  "notes": "Bibles: KJV and Reina-Valera 1909 are no longer included. After updating, import your church's Bibles on each Mac (Bible window, + Add a Bible) before the next service. New: a pre-service check under the playlist name shows Ready or what to fix (screens connected and on, missing pictures or videos, Bible passages, camera, OBS), each with a fix button. Screens stay put: the projector and stage screens are remembered by name and size, come back on their own when turned on late or replugged, the Mac does not sleep or dim during a service, and a message tells you if a screen drops. Sermon points can use a designed look (bold, centered, or light); pick one in Sermon Studio, Settings. Make sermon from PDF in Preaching mode. Drag pictures and videos from the media bin onto any playlist item. Switch a verse to another version from the Slide panel. Lyrics and scripture sent to OBS have a shadow so they read over the camera. Camera tracking uses the smaller camera stream for less delay.",
+  "version": "0.53.15",
+  "date": "2026-12-09T00:41:37.103Z",
+  "notes": "Bible slides can no longer be edited by accident. Removed the Prev/Next and section buttons under the preview. Edit Lyrics only shows when an item has lyrics. New Clear button on the Media panel. Panel headers are now light gray. Logo/Props now uses one logo file you choose (Choose logo…), separate from the playlist. Streaming now runs only through OBS; StageWay's own streaming was removed. New built-in Announcements library folder: it can be renamed but not deleted. Right-click any library folder and choose Add to Every Planning Center Playlist so it shows up in every imported plan. Slides you drop onto that playlist item stay in that playlist only.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.14/StageWay-0.53.14-arm64.zip",
-      "sha256": "88a93dd765328b44a45b118fd0f6a10fd5b51d8aecc4e94539c9256d17c6464a",
-      "sig": "9QM4GJIJNFLb8Rx3RE5sr8/QX6DTFGn/26rdhfZl+b1LawiRqvUX/30VOSmUDiVTXaowTDG31ckM1BQRe78UCQ==",
-      "size": 187813713
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.15/StageWay-0.53.15-arm64.zip",
+      "sha256": "3b2ca2cb9338116b738675a6f11d581bd97588ac65eeb0e51b6712effe0d6d6f",
+      "sig": "OPopN2yPZA5hbZByii0w6N0RSqdi9FX4Qtm54Ih0nyGKZyAy0Yv2kJAWbPINViVNKvmJUTLepOqiZufWF4e5CQ==",
+      "size": 187812234
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.14/StageWay-0.53.14-x64.zip",
-      "sha256": "57d3efa8200e7d9e3e5d2580b5dd845fd968df4ba47c01473f49270e59abc5ec",
-      "sig": "A3SPAqvlYOeCwsioQUTK/tfAK6yoAQJwEDbq7LJL5ikwnF10e9hskOZFeg6oCsTieQlMdkt6L/nv4Fep3jFEAg==",
-      "size": 195018379
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.15/StageWay-0.53.15-x64.zip",
+      "sha256": "65b89e66f01610729f1992d88a96540b1b2fd676f10b6343cf1ac05825d7e1d5",
+      "sig": "G/jMQvjlSJ5WvH+Pqt0SuVF1iAy6V8nc5JZyy46zaO0bSS+lP8drI94oePGLjZJX9OtpgAO/LDQrE06/sji4Aw==",
+      "size": 195016907
     }
   }
 }
