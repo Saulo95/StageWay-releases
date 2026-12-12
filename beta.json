@@ -1,19 +1,19 @@
 {
-  "version": "0.53.16",
-  "date": "2026-12-12T01:30:30.727Z",
-  "notes": "Camera tracking now finds people more reliably: if the Mac's graphics chip finds no one, it switches to the main processor on its own, and the hint says how many people it found. Floating panels like Camera now stay fully on screen, including in full screen, and their Pin, ⋯ and ✕ buttons are readable again.",
+  "version": "0.53.17",
+  "date": "2026-12-12T15:01:30.228Z",
+  "notes": "New cleaner look with tabs and a status bar. Layouts are simpler, with a Save button. Bible opens as an overlay. Playlist items show green dots, and the items list is now called Service. Lyrics can show 1, 2 or 3 lines at a time. Camera tracking is smoother and easier to set up. Songs no longer show VERSO or CORO as their own slides. Click a slide in the Library to show it without adding the song to the playlist. Video slides use the Pictures layout on the stage screen. The Stage screen buttons (Layout, Notes + media, Slide, Media) now work with your layouts. StageWay asks before quitting. Neutral Graphite is the default look, and the media area no longer cuts off.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.16/StageWay-0.53.16-arm64.zip",
-      "sha256": "2bd502a2aba08e7ec035bdc719537fa6e9cffe76fbd60edefb7ceb81d7e6612b",
-      "sig": "+1ty4WBmy5Ae3F4WxePDIiav6hGQuoMIqtmyYA02/GqYu52VMMILiHFQcRIFjWdhcfnljl0EATnN3ovvN6beAQ==",
-      "size": 187813394
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.17/StageWay-0.53.17-arm64.zip",
+      "sha256": "e213277c0cd4d132d9199a28a3c1338c8f9c694e25fc9d303d0e15dff734a924",
+      "sig": "MGHxS4bQjvzUsW5iEy36D/86mV3UzJP5PJjKhQipSEOn9XmnSIueMeMKjDROtxR19YieWV/hxpJVVylAVShLAg==",
+      "size": 187828792
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.16/StageWay-0.53.16-x64.zip",
-      "sha256": "fd6314c24a34b6dcc56636189dccbc8052cb42ca9ccc70ed9b5748ba5275d250",
-      "sig": "feyYX7tcfQc5QzIekcRgXeVUa2U5PdTg14MwFQmqNY0ctls5PhqQNdJmeWUPl7R5G6OjnmJEjhwIAmxmvXC5AQ==",
-      "size": 195018078
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.17/StageWay-0.53.17-x64.zip",
+      "sha256": "5771789f51dde74db6306ece9c318e8c9331f928cd66b6cddd13845fdd6dca3d",
+      "sig": "Dr3jdnBtgSIML/8QgHi/ogjNNxrw+hXrlDjTFyRHK09Q2UNYzxWuySQcnu56OQlMLpqAaRJo0ly2dO7QMbguAw==",
+      "size": 195033462
     }
   }
 }
