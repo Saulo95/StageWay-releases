@@ -1,19 +1,19 @@
 {
-  "version": "0.53.15",
-  "date": "2026-12-09T00:41:37.103Z",
-  "notes": "Bible slides can no longer be edited by accident. Removed the Prev/Next and section buttons under the preview. Edit Lyrics only shows when an item has lyrics. New Clear button on the Media panel. Panel headers are now light gray. Logo/Props now uses one logo file you choose (Choose logo…), separate from the playlist. Streaming now runs only through OBS; StageWay's own streaming was removed. New built-in Announcements library folder: it can be renamed but not deleted. Right-click any library folder and choose Add to Every Planning Center Playlist so it shows up in every imported plan. Slides you drop onto that playlist item stay in that playlist only.",
+  "version": "0.53.16",
+  "date": "2026-12-12T01:30:30.727Z",
+  "notes": "Camera tracking now finds people more reliably: if the Mac's graphics chip finds no one, it switches to the main processor on its own, and the hint says how many people it found. Floating panels like Camera now stay fully on screen, including in full screen, and their Pin, ⋯ and ✕ buttons are readable again.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.15/StageWay-0.53.15-arm64.zip",
-      "sha256": "3b2ca2cb9338116b738675a6f11d581bd97588ac65eeb0e51b6712effe0d6d6f",
-      "sig": "OPopN2yPZA5hbZByii0w6N0RSqdi9FX4Qtm54Ih0nyGKZyAy0Yv2kJAWbPINViVNKvmJUTLepOqiZufWF4e5CQ==",
-      "size": 187812234
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.16/StageWay-0.53.16-arm64.zip",
+      "sha256": "2bd502a2aba08e7ec035bdc719537fa6e9cffe76fbd60edefb7ceb81d7e6612b",
+      "sig": "+1ty4WBmy5Ae3F4WxePDIiav6hGQuoMIqtmyYA02/GqYu52VMMILiHFQcRIFjWdhcfnljl0EATnN3ovvN6beAQ==",
+      "size": 187813394
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.15/StageWay-0.53.15-x64.zip",
-      "sha256": "65b89e66f01610729f1992d88a96540b1b2fd676f10b6343cf1ac05825d7e1d5",
-      "sig": "G/jMQvjlSJ5WvH+Pqt0SuVF1iAy6V8nc5JZyy46zaO0bSS+lP8drI94oePGLjZJX9OtpgAO/LDQrE06/sji4Aw==",
-      "size": 195016907
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.16/StageWay-0.53.16-x64.zip",
+      "sha256": "fd6314c24a34b6dcc56636189dccbc8052cb42ca9ccc70ed9b5748ba5275d250",
+      "sig": "feyYX7tcfQc5QzIekcRgXeVUa2U5PdTg14MwFQmqNY0ctls5PhqQNdJmeWUPl7R5G6OjnmJEjhwIAmxmvXC5AQ==",
+      "size": 195018078
     }
   }
 }
