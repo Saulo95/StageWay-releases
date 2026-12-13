@@ -1,19 +1,19 @@
 {
-  "version": "0.53.19",
-  "date": "2026-12-13T18:15:23.193Z",
-  "notes": "Sermon pictures from Planning Center: PNG and JPG files on the preaching item come in as slides of that one item. Colour-coded sermon notes import correctly: purple for the media team and pictures (with their cues), black and blue points in both languages, blue preacher notes, and yellow-highlighted verses shown in both languages. Each picture goes on its matching slide. Verse lists like Luke 22:42,44 keep every verse. New handout maker in Sermon Studio, Export, Handout PDF: editable templates with an English side and a Spanish side on half-letter paper.",
+  "version": "0.53.20",
+  "date": "2026-12-13T18:22:27.136Z",
+  "notes": "Handout preview now shows both pages.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.19/StageWay-0.53.19-arm64.zip",
-      "sha256": "ee3e3736485a4b45d4509125446285b064b03b0d3b808476f33a2641efe152c6",
-      "sig": "Vtg4ctRGiNBn97bH37cykM3TIMEXewHD4hKP/sp2RcFtC3PoiaHRskMIZb5sdQDWHTCHtxD6hl9ePE+wj76FAg==",
-      "size": 187847841
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.20/StageWay-0.53.20-arm64.zip",
+      "sha256": "223521e1830ad373537e83fea0faef27a705b36fd4a46e50d690a11f59c5e09a",
+      "sig": "tZbM/i/WhBNjiQeY1sDnEVBGufk/C45RQtNXXitM0A0D2ZvpSDs19dTnTKJgWI4Q79fPG7mEuvsJLy+01ijiBQ==",
+      "size": 187847978
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.19/StageWay-0.53.19-x64.zip",
-      "sha256": "7384d86184b7c523d8de924cb153957b83150787a23e1f72c1c7d1bfef323133",
-      "sig": "I55cMv9GFGarISAMKXzqu2p7IC/6CXmQWOAHrqnZumrr6dOnk4ePYGlGsejJS3WWB3lF9Hl/e7ZcOZpzAEL7DQ==",
-      "size": 195052519
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.20/StageWay-0.53.20-x64.zip",
+      "sha256": "2c97396cc7a81044cb0ab0f9df531c3aa4a25b51696b1a0afb406a1f3435fce2",
+      "sig": "0Dr06C9B10Vw3nQhpILUR4rP1MZ2XQUGxa3JOBdgoeLyiiMeDmeszOTJWagm1NEeAukD+C8fLx2D6gCdxEhbBg==",
+      "size": 195052631
     }
   }
 }
