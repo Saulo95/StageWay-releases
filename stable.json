@@ -1,19 +1,19 @@
 {
-  "version": "0.53.20",
-  "date": "2026-12-13T18:22:27.136Z",
-  "notes": "Handout preview now shows both pages.",
+  "version": "0.53.21",
+  "date": "2026-12-13T19:10:36.972Z",
+  "notes": "Preaching mode: verses show in your screens' Bible layout and always side by side, preview tabs for each screen (including Stage), and Edit layout from Preaching mode. Handout preview fixed.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.20/StageWay-0.53.20-arm64.zip",
-      "sha256": "223521e1830ad373537e83fea0faef27a705b36fd4a46e50d690a11f59c5e09a",
-      "sig": "tZbM/i/WhBNjiQeY1sDnEVBGufk/C45RQtNXXitM0A0D2ZvpSDs19dTnTKJgWI4Q79fPG7mEuvsJLy+01ijiBQ==",
-      "size": 187847978
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.21/StageWay-0.53.21-arm64.zip",
+      "sha256": "0222e4b6972c0ba37f45edb404ed6658fc4afcdfbccf0b549bb83dc9e5e4e020",
+      "sig": "a5RX38hYO3yBUBDpf8TkMniuD/X+VWt3LgxyVwg22KuKTZV/GRjK9X30iN6BLvS4ewOuJ/IP5q4Jv04izs4ABg==",
+      "size": 187850846
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.20/StageWay-0.53.20-x64.zip",
-      "sha256": "2c97396cc7a81044cb0ab0f9df531c3aa4a25b51696b1a0afb406a1f3435fce2",
-      "sig": "0Dr06C9B10Vw3nQhpILUR4rP1MZ2XQUGxa3JOBdgoeLyiiMeDmeszOTJWagm1NEeAukD+C8fLx2D6gCdxEhbBg==",
-      "size": 195052631
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.21/StageWay-0.53.21-x64.zip",
+      "sha256": "a5ef73d4a6c35c7d8fc0ab296ac478ccf89d486b2c90766761c7b6c1fe73304a",
+      "sig": "woi5JZNdZ3L2yOWywxcj990SBDcwtd1L1PSJ0AQx6z7ZLhAeOFgeWn03b4HwNBRjbHmZXfPg6S4SxRuPhMm5AQ==",
+      "size": 195055510
     }
   }
 }
