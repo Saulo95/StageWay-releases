@@ -1,19 +1,19 @@
 {
-  "version": "0.53.18",
-  "date": "2026-12-12T16:33:20.301Z",
-  "notes": "Move to another Mac: File, Move to Another Mac saves one file with your keys (locked with a password) and your imported Bibles. Open it on the other Mac to bring them in. Sign-ins like Slack and Planning Center stay behind, so you sign in again there. Also: Stage screen buttons now work with your layouts (Notes is now called Layout), and video slides show the right stage layout without the hidden words.",
+  "version": "0.53.19",
+  "date": "2026-12-13T18:15:23.193Z",
+  "notes": "Sermon pictures from Planning Center: PNG and JPG files on the preaching item come in as slides of that one item. Colour-coded sermon notes import correctly: purple for the media team and pictures (with their cues), black and blue points in both languages, blue preacher notes, and yellow-highlighted verses shown in both languages. Each picture goes on its matching slide. Verse lists like Luke 22:42,44 keep every verse. New handout maker in Sermon Studio, Export, Handout PDF: editable templates with an English side and a Spanish side on half-letter paper.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.18/StageWay-0.53.18-arm64.zip",
-      "sha256": "6ca290aea70a10a1528cff46ceb7a2ce97d7be09966557a18a2f15f5cee8faa2",
-      "sig": "fj1i0a0HMIA4xROyRAWgd0w5CdLTdu4Yv6jpm5zYAVUuL3civUVqqrGonqGe2bo7FC1zhtX2u+5/7a1pKXj8Ag==",
-      "size": 187833998
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.19/StageWay-0.53.19-arm64.zip",
+      "sha256": "ee3e3736485a4b45d4509125446285b064b03b0d3b808476f33a2641efe152c6",
+      "sig": "Vtg4ctRGiNBn97bH37cykM3TIMEXewHD4hKP/sp2RcFtC3PoiaHRskMIZb5sdQDWHTCHtxD6hl9ePE+wj76FAg==",
+      "size": 187847841
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.18/StageWay-0.53.18-x64.zip",
-      "sha256": "e65ada612a73c1f53f963f9d3e72dd5d047d8005751bb724d9459e4e5934c286",
-      "sig": "5qtGeCnrcAMPttlIfgx+k4sGq2QQkO51RAADGFa2HkbyHAJ0MGgM+3zekZdBsJ5smnia61WEJjbMJMbRA/sGCw==",
-      "size": 195038666
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.19/StageWay-0.53.19-x64.zip",
+      "sha256": "7384d86184b7c523d8de924cb153957b83150787a23e1f72c1c7d1bfef323133",
+      "sig": "I55cMv9GFGarISAMKXzqu2p7IC/6CXmQWOAHrqnZumrr6dOnk4ePYGlGsejJS3WWB3lF9Hl/e7ZcOZpzAEL7DQ==",
+      "size": 195052519
     }
   }
 }
