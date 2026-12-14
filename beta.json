@@ -1,19 +1,19 @@
 {
-  "version": "0.53.22",
-  "date": "2026-12-13T23:50:28.268Z",
-  "notes": "Preaching is now three steps: Start, Prepare and Present. Start lists sermons sent to the shared church folder (Google Drive) or attached in Planning Center, the notes file, or My Sermons. Prepare edits one part at a time and can send the sermon to the church folder. Present has big Back and Next buttons, and the Bible and look settings in one drawer. Verses show in your screens' Bible layout, side by side, with preview tabs for each screen. Quitting now closes StageWay completely. Handout preview fixed.",
+  "version": "0.53.23",
+  "date": "2026-12-14T00:59:09.239Z",
+  "notes": "Preaching: verses always show in English and Spanish (CEB and NVI), with an Apply to all verses button. Adding the same sermon or verse twice no longer makes copies. Drag a sermon file onto StageWay, or attach it in Planning Center, and it goes into Preaching. New Export button in Present saves the slides exactly as they look, as a PDF, PowerPoint or pictures. Write it here now always starts a blank sermon, and there's a New blank sermon button in Prepare.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.22/StageWay-0.53.22-arm64.zip",
-      "sha256": "91768973886704e523fdcd2a8f643c222a57777443f62116b2c4b6426b8a6f33",
-      "sig": "dhQoBMdKuOa3nMnq22bIDQJLIlKe06U3fE2Foo93jDD7oELSfiaMCb+BedwHH55/OiFjXCMVIo5cx60umE4aDg==",
-      "size": 187856444
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.23/StageWay-0.53.23-arm64.zip",
+      "sha256": "10bc9c7080107c41b0e8b70d93a5c2c14c6c3c4cedecf058f78cb98fb2e15d95",
+      "sig": "jyfx2COrRi3k2Dp0cP0j1NY8jnVlzw/2hIwFCxWQBqZVNOPTYLTLFPbk017VXkd69+Z6ndPUvHrszOaEYy0jBw==",
+      "size": 187861736
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.22/StageWay-0.53.22-x64.zip",
-      "sha256": "28ab23003b46881775df59eff4d3bfa25033ddef46667ba2883c1f6f3c66ccf9",
-      "sig": "IazJQxQrk7ZqGkMmtGeGMEIrq4kSP/k0MJ9zjrk2kH8x5ohS65iB1CABfwcGd8bHcLnX9+KyieH61rSWpumeAA==",
-      "size": 195061103
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.23/StageWay-0.53.23-x64.zip",
+      "sha256": "5b341d8c6cef9569c7f8e508c8cc5be14f89595ce133061a770118d815acc326",
+      "sig": "w1/guEMXmc/FPJY2orOPvUMGPSOBrO2myn87+CyIhtKXbONBSwh7cM265++Jx0woaU3FvjVDpVSMu0h+FcZmAA==",
+      "size": 195066398
     }
   }
 }
