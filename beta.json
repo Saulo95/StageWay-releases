@@ -1,19 +1,19 @@
 {
-  "version": "0.53.23",
-  "date": "2026-12-14T00:59:09.239Z",
-  "notes": "Preaching: verses always show in English and Spanish (CEB and NVI), with an Apply to all verses button. Adding the same sermon or verse twice no longer makes copies. Drag a sermon file onto StageWay, or attach it in Planning Center, and it goes into Preaching. New Export button in Present saves the slides exactly as they look, as a PDF, PowerPoint or pictures. Write it here now always starts a blank sermon, and there's a New blank sermon button in Prepare.",
+  "version": "0.53.24",
+  "date": "2026-12-14T01:52:28.654Z",
+  "notes": "Preaching is simpler. The opening screen lists the sermons in the church Drive folder and Planning Center, with Import a file and New blank sermon. Once a sermon is open there are just two tabs, Prepare and Present, and one Sermon menu for opening, saving, exporting and the Bible and timer settings. Present is decluttered, with a single Show now for verses and one Clear the screen button that keeps the background playing. Also fixed: Export and other sub-menus did nothing when clicked.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.23/StageWay-0.53.23-arm64.zip",
-      "sha256": "10bc9c7080107c41b0e8b70d93a5c2c14c6c3c4cedecf058f78cb98fb2e15d95",
-      "sig": "jyfx2COrRi3k2Dp0cP0j1NY8jnVlzw/2hIwFCxWQBqZVNOPTYLTLFPbk017VXkd69+Z6ndPUvHrszOaEYy0jBw==",
-      "size": 187861736
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.24/StageWay-0.53.24-arm64.zip",
+      "sha256": "60b1dacc7be54d13aeb02712ea26ed97dadecf9271a1353ebae2f05679db9fbe",
+      "sig": "SQfZS+Ood5KryMx2dvxVNqwjBKvh0KUHHDiOmIqiFYsPPPN1BTO0+6FHP7+tA1qJ5GULfCViqgAxYVvWi7mhCQ==",
+      "size": 187862668
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.23/StageWay-0.53.23-x64.zip",
-      "sha256": "5b341d8c6cef9569c7f8e508c8cc5be14f89595ce133061a770118d815acc326",
-      "sig": "w1/guEMXmc/FPJY2orOPvUMGPSOBrO2myn87+CyIhtKXbONBSwh7cM265++Jx0woaU3FvjVDpVSMu0h+FcZmAA==",
-      "size": 195066398
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.24/StageWay-0.53.24-x64.zip",
+      "sha256": "a75fb011462f6e5114ad612fdb93017fd24ad88b96cceeed8fd9a5c72126d23b",
+      "sig": "zsfWqxHcX75MKfH0Il2sOhjSS2WDNdov7biZtTy1hk8cLEbKqo8LOZfqoflqwtPX2jDQUR+D66Hzb0CF06U5Ag==",
+      "size": 195067330
     }
   }
 }
