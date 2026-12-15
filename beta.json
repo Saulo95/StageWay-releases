@@ -1,19 +1,19 @@
 {
-  "version": "0.53.25",
-  "date": "2026-12-15T02:12:12.146Z",
-  "notes": "Improved slide selection, bilingual Bible safeguards, redesigned layout navigation, Canva integration in Creator, selective settings transfers, and better media organization.",
+  "version": "0.53.26",
+  "date": "2026-12-15T02:26:19.488Z",
+  "notes": "Fix Bible verses showing more than 1 per slide as a default",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.25/StageWay-0.53.25-arm64.zip",
-      "sha256": "913c22bc29e99969ec2f8529261fd1962971ee31e89a22a8c67b05dd8eb5461e",
-      "sig": "CoZFk1lXTkH62TnVaCVcBSFb4mEzUfE1ga1Slem/gqSlaTt330aoKbcuaZq/EYhRAXJ+4bHYyPoPSUTGcaRWCw==",
-      "size": 187872933
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.26/StageWay-0.53.26-arm64.zip",
+      "sha256": "e2f660c1cdfe2fd24ee4fe3be6df47087cb14bed39b3c9243187ba40d6c1c93a",
+      "sig": "n2dEE9mt8CfYmAHthv1XZuzjBwQiXntP8vG3h33rp8uHTy/k0Gj0e10/NOlwE/o7AmJ4tqdyrDs3EpGf15uhDg==",
+      "size": 187874697
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.25/StageWay-0.53.25-x64.zip",
-      "sha256": "0b59eac2df4b98dcd6576053f7e81cb18a633545c86150e6fe8a3c8fc9e16ccb",
-      "sig": "ASosnjlbXcrAqqF95J2Rz1RqnaFm3Kotw63pyTg1v2DNI3Tg1qgRYzQ5LqnI/KcV1Qar+GO5SrwsjL47jqTBAg==",
-      "size": 195077612
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.26/StageWay-0.53.26-x64.zip",
+      "sha256": "237a496adb5a6609212688e71b274d5067c36fa2e05dcfc599ff622b8cd3b893",
+      "sig": "6DQcDjM6AQcKRmbzmeW5zbciFUWYAni8xvX0bg0JT7WOM87fpdFST9ri4pt5PFwy/gM4JUKM/M8LfLBbWvNvCA==",
+      "size": 195079361
     }
   }
 }
