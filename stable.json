@@ -1,19 +1,19 @@
 {
-  "version": "0.53.24",
-  "date": "2026-12-14T01:52:28.654Z",
-  "notes": "Preaching is simpler. The opening screen lists the sermons in the church Drive folder and Planning Center, with Import a file and New blank sermon. Once a sermon is open there are just two tabs, Prepare and Present, and one Sermon menu for opening, saving, exporting and the Bible and timer settings. Present is decluttered, with a single Show now for verses and one Clear the screen button that keeps the background playing. Also fixed: Export and other sub-menus did nothing when clicked.",
+  "version": "0.53.27",
+  "date": "2026-12-15T02:52:53.450Z",
+  "notes": "The church logo (Logo / Props) now shows on audience screens that use a screen layout.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.24/StageWay-0.53.24-arm64.zip",
-      "sha256": "60b1dacc7be54d13aeb02712ea26ed97dadecf9271a1353ebae2f05679db9fbe",
-      "sig": "SQfZS+Ood5KryMx2dvxVNqwjBKvh0KUHHDiOmIqiFYsPPPN1BTO0+6FHP7+tA1qJ5GULfCViqgAxYVvWi7mhCQ==",
-      "size": 187862668
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.27/StageWay-0.53.27-arm64.zip",
+      "sha256": "5ce2b9dda081b82395ed0577422b5f6a29cd518bf582bfefeed97cd6e5ccec1a",
+      "sig": "jpGmiFcZFzPA4Cgeac4GnwcJG77w9UNaltUWnMTxyEdMhHuR7gkLBcNm+0QIIbCV5GtaPFcDEXHGppgxjScVCQ==",
+      "size": 187873059
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.24/StageWay-0.53.24-x64.zip",
-      "sha256": "a75fb011462f6e5114ad612fdb93017fd24ad88b96cceeed8fd9a5c72126d23b",
-      "sig": "zsfWqxHcX75MKfH0Il2sOhjSS2WDNdov7biZtTy1hk8cLEbKqo8LOZfqoflqwtPX2jDQUR+D66Hzb0CF06U5Ag==",
-      "size": 195067330
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.27/StageWay-0.53.27-x64.zip",
+      "sha256": "bf3c1be18965f3edb8f8498d7f280ebf4c95dd8f8c8de40c420733ac16f28f61",
+      "sig": "s6Hu53BqkqWtmIKOta8zZGOO26ltG1AOzNYc1FqO0DdCIwaA7l/Ywm5A7jZaRvh/h3Dbq2RrNw8uBMx4Vv87DA==",
+      "size": 195077720
     }
   }
 }
