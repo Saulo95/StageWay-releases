@@ -1,19 +1,25 @@
 {
-  "version": "0.53.27",
-  "date": "2026-12-15T02:52:53.450Z",
-  "notes": "The church logo (Logo / Props) now shows on audience screens that use a screen layout.",
+  "version": "0.53.30",
+  "date": "2026-12-24T16:21:47.315Z",
+  "notes": "Preaching: click the timer at the top to start, pause, reset, add or take away minutes, or use one of your saved timers. Sounds now play without taking your slide off the screen, with Pause, Stop and volume above Back and Next. Clear the screen does not stop a sound; use Stop or F3. Sound cards show a bigger title. The left panel is easier to read and more compact, and you can drag its edge to resize it. The right panel no longer shows the preacher notes; they stay in the left panel. A word hidden on a slide now shows one blank, not two. New: use a phone as a camera. In Media, click + Live Video, then Camera app (NDI or IP). It is picture only, no sound. Test it before using it in a service.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.27/StageWay-0.53.27-arm64.zip",
-      "sha256": "5ce2b9dda081b82395ed0577422b5f6a29cd518bf582bfefeed97cd6e5ccec1a",
-      "sig": "jpGmiFcZFzPA4Cgeac4GnwcJG77w9UNaltUWnMTxyEdMhHuR7gkLBcNm+0QIIbCV5GtaPFcDEXHGppgxjScVCQ==",
-      "size": 187873059
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-arm64.zip",
+      "sha256": "84f8163f0505df68b46ff75e2338ff989721b6e3be1fc25e55bcd64ba05a7eff",
+      "sig": "A5grlmGgxKdnk/UazORdv4GyGWMpuFQLFBUoFXEkBxgBmnEhV72wjg0oBrUJBpLeJDKB5UJs7VZytE3UFD08Bg==",
+      "size": 189300936
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.27/StageWay-0.53.27-x64.zip",
-      "sha256": "bf3c1be18965f3edb8f8498d7f280ebf4c95dd8f8c8de40c420733ac16f28f61",
-      "sig": "s6Hu53BqkqWtmIKOta8zZGOO26ltG1AOzNYc1FqO0DdCIwaA7l/Ywm5A7jZaRvh/h3Dbq2RrNw8uBMx4Vv87DA==",
-      "size": 195077720
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-x64.zip",
+      "sha256": "33024b66cca8b873010b8886b986b5aa2774b0223ccfdf239567b3c5f930f794",
+      "sig": "Ai4doD5l329TfomxJP7IMqzp/w1cngIPB2w1obDH0Q99R871KgABDT8JMhkssxBVbYLsLVxI6P+QJMt4gkczAA==",
+      "size": 196505608
+    },
+    "win32-x64": {
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-x64.exe",
+      "sha256": "afd95642f65a8519b6d7b4d23fe6a6b16d1952fccbcbdda18fb43640837e07ce",
+      "sig": "sDSRuL6icNJVTIO4/3oqhiZ1LbYURLG/VRx/e79iRGVxrggk6ArZShiFaxfbwDnzdYdKJ8ai5yeFUrM/s5BaBQ==",
+      "size": 169285002
     }
   }
 }
