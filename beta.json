@@ -1,25 +1,25 @@
 {
-  "version": "0.53.28",
-  "date": "2026-12-24T04:01:23.799Z",
-  "notes": "Preaching: the new Web Studio button opens a simple sermon editor. Send to StageWay puts the sermon in the open service; nothing goes live by itself. Sermons can have an Images card, and subtitles and each verse get their own slide. Media team notes are teal slides only operators see; Next skips them. On an Images card, the note now comes before the pictures. In Preaching > Present, the live part of the outline stays readable in long sermons, and slide previews no longer cut off words. Screens: if a screen covers StageWay, press Esc to turn it off. StageWay also asks before covering itself. Updates: from this version on, StageWay asks before it downloads or installs an update. New: Lighting (Present menu) with scenes and Art-Net; test it before using it in a service. Learning Center (Help menu) has picture guides that work offline. Plan files can go straight to the header or item you pick. On Mac, menus stay visible in full screen. StageWay recovers its window better after a monitor is unplugged.",
+  "version": "0.53.29",
+  "date": "2026-12-24T07:34:30.398Z",
+  "notes": "Preaching: write sermons in Web Studio and use Preaching to present. The Prepare tab is hidden; saved sermons still open from the first Preaching screen. New Edit sermon button changes the open sermon without sending it again. Present can search for images and sounds, set one layout for all verses and one for points, and export to Word, PDF, PowerPoint or your handout. PDF and Word notes can become slides. The right panel is simpler. Web Studio: new Help guide, save your usual Bibles for new sermons, and clearer handout blanks: outlined words are blank on paper only, solid purple words also stay hidden on screen. Several verses can stay in one card. Bibles: fixed missing words in some translations, like CEB. Please import the CEB again, then any sermon that uses it.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.28/StageWay-0.53.28-arm64.zip",
-      "sha256": "2d4943066e54dcf6e4f189431d9d04bac01c2b8efd27581054a8a9551f148170",
-      "sig": "BzLg5Ia8uPmB18HMnWmqbtdqtP2cnB5GNrcajq9KAz0peuh/ZAuMnE55VKK8IA/lvqq/OrxiOHfJvQND6BbwBg==",
-      "size": 189083729
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.29/StageWay-0.53.29-arm64.zip",
+      "sha256": "ff0d605bcc9b659ada1eda5d837a2aa90819bf6c4eeeda9ddc4848b141fbc3cd",
+      "sig": "2ASEeh4BciSPoynD2AK1Zvf2//tFhp6YJeM3etGnX2DZH7LbJ1xSamNTbYiQpQ2uy9sT4X+3EZ9e6lIuPaRsCQ==",
+      "size": 189288111
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.28/StageWay-0.53.28-x64.zip",
-      "sha256": "9729621753cda6a9a150b6f9eb7985c8e37471ef5ba8a6a06240df2c654e83d3",
-      "sig": "C0NKbHsZIcXO4f1oxUMFKJzYQ2smOM0EPAbA5c7DvxFQZP6bMUG40ykquEGup0bdGnwlcs8ggz04XgzUHd5tDQ==",
-      "size": 196288397
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.29/StageWay-0.53.29-x64.zip",
+      "sha256": "6c86062805e0902bc0e667392bf6cc1084de4ad70313653dfa66723afd0d6140",
+      "sig": "C1fgjD9c9WCnY7c9KW2tjZTfijg60mwuQOiQ5sRrkhvIUsf0BNtbeJNzVBcBytJ5jKfy1H61l46bWC+5rg2fBQ==",
+      "size": 196492784
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.28/StageWay-0.53.28-x64.exe",
-      "sha256": "0d70dbfb31c15cb0adc1cc7e38e3dce761906cc22f4caa79667cfd872c8b729f",
-      "sig": "Q+1ThpANXN539gT6XYtJbO0c8tnRfosfSXNPT56iIhfBxu3NT64wGH1LaCXDSwz8YTgYbsL96xhBjRphEZvyCg==",
-      "size": 169076450
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.29/StageWay-0.53.29-x64.exe",
+      "sha256": "d6a9ed304936fa26970828dcfc65ff514b8cc0d69f3bb9c787bd830ab41f2167",
+      "sig": "uWRZxvf6b+OFm+5c+7enlDkxpz6tJVKrS9860P84xkysDCIZzXNcI3zCyWNEbwdZ6XiBqRg3mwOJUVlcn8ttCA==",
+      "size": 169275764
     }
   }
 }
