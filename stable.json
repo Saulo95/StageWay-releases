@@ -1,25 +1,25 @@
 {
-  "version": "0.53.30",
-  "date": "2026-12-24T16:21:47.315Z",
-  "notes": "Preaching: click the timer at the top to start, pause, reset, add or take away minutes, or use one of your saved timers. Sounds now play without taking your slide off the screen, with Pause, Stop and volume above Back and Next. Clear the screen does not stop a sound; use Stop or F3. Sound cards show a bigger title. The left panel is easier to read and more compact, and you can drag its edge to resize it. The right panel no longer shows the preacher notes; they stay in the left panel. A word hidden on a slide now shows one blank, not two. New: use a phone as a camera. In Media, click + Live Video, then Camera app (NDI or IP). It is picture only, no sound. Test it before using it in a service.",
+  "version": "0.53.31",
+  "date": "2026-12-25T16:07:46.681Z",
+  "notes": "stageway beta \"Preaching: Edit sermon has a new, faster design. The whole sermon is one simple list with English and Spanish side by side. Press Enter for the next point and Tab for the Spanish. Type a verse like John 3:16 and press Enter to make it a Scripture card. Blanks, notes, verses and images for the selected line are in the panel on the right. The Help button has a new picture guide. Sermons you already made still open. Updates: if your playlist is not saved, you can now choose Save and install, Install without saving, or Cancel. If you install without saving, your changes are still there after the update. Live Video: the Camera app panel has a button to check the picture from your phone, and clearer messages when there is no picture.\"",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-arm64.zip",
-      "sha256": "84f8163f0505df68b46ff75e2338ff989721b6e3be1fc25e55bcd64ba05a7eff",
-      "sig": "A5grlmGgxKdnk/UazORdv4GyGWMpuFQLFBUoFXEkBxgBmnEhV72wjg0oBrUJBpLeJDKB5UJs7VZytE3UFD08Bg==",
-      "size": 189300936
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.31/StageWay-0.53.31-arm64.zip",
+      "sha256": "fc87cc49f0cf07d9bf8e57de508b5b9ee28b505b2ded6c3d9f1087e4dcd1180d",
+      "sig": "oSxyUJjj2jhrH/bsa5FWKNZwcoM35/iVbHZBpCdd0L6b6I3ZphqBBIubY2DRTjNnihmQnE+u/BqETH1fCnYTDw==",
+      "size": 189374449
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-x64.zip",
-      "sha256": "33024b66cca8b873010b8886b986b5aa2774b0223ccfdf239567b3c5f930f794",
-      "sig": "Ai4doD5l329TfomxJP7IMqzp/w1cngIPB2w1obDH0Q99R871KgABDT8JMhkssxBVbYLsLVxI6P+QJMt4gkczAA==",
-      "size": 196505608
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.31/StageWay-0.53.31-x64.zip",
+      "sha256": "87e122bf3d45aa07a45a02a6f31028195b51962f97fbf99ee3012a3f0a0f273d",
+      "sig": "6wokOV1cJbx5jPkdLgMapEZQjhjkiZavjTs4/4nUEYrTchFw28rPqF7TqqOptxiMZU4cfbnv9cT9/A83kpb3DA==",
+      "size": 196579121
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.30/StageWay-0.53.30-x64.exe",
-      "sha256": "afd95642f65a8519b6d7b4d23fe6a6b16d1952fccbcbdda18fb43640837e07ce",
-      "sig": "sDSRuL6icNJVTIO4/3oqhiZ1LbYURLG/VRx/e79iRGVxrggk6ArZShiFaxfbwDnzdYdKJ8ai5yeFUrM/s5BaBQ==",
-      "size": 169285002
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.31/StageWay-0.53.31-x64.exe",
+      "sha256": "8ec847fd986e9fe829e12e6f12bef0f1d26a8db466ae5a42988599c4e410b7a4",
+      "sig": "jabuO7uekgaTPiQqQLavaRCxYzKYZ9g42NXqBiijV9G8dU76KjMnypFJWSpiGsyX0o7wlUNx7KZTSFiXnXU8CA==",
+      "size": 169358332
     }
   }
 }
