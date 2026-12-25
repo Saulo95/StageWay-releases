@@ -1,7 +1,7 @@
 {
   "version": "0.53.31",
   "date": "2026-12-25T16:07:46.681Z",
-  "notes": "stageway beta \"Preaching: Edit sermon has a new, faster design. The whole sermon is one simple list with English and Spanish side by side. Press Enter for the next point and Tab for the Spanish. Type a verse like John 3:16 and press Enter to make it a Scripture card. Blanks, notes, verses and images for the selected line are in the panel on the right. The Help button has a new picture guide. Sermons you already made still open. Updates: if your playlist is not saved, you can now choose Save and install, Install without saving, or Cancel. If you install without saving, your changes are still there after the update. Live Video: the Camera app panel has a button to check the picture from your phone, and clearer messages when there is no picture.\"",
+  "notes": "Preaching: Edit sermon has a new, faster design. The whole sermon is one simple list with English and Spanish side by side. Press Enter for the next point and Tab for the Spanish. Type a verse like John 3:16 and press Enter to make it a Scripture card. Blanks, notes, verses and images for the selected line are in the panel on the right. The Help button has a new picture guide. Sermons you already made still open. Updates: if your playlist is not saved, you can now choose Save and install, Install without saving, or Cancel. If you install without saving, your changes are still there after the update. Live Video: the Camera app panel has a button to check the picture from your phone, and clearer messages when there is no picture.",
   "files": {
     "arm64": {
       "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.31/StageWay-0.53.31-arm64.zip",
