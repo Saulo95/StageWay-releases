@@ -1,25 +1,25 @@
 {
-  "version": "0.53.37",
-  "date": "2026-12-26T19:53:08.393Z",
-  "notes": "Modify media team slides",
+  "version": "0.53.38",
+  "date": "2026-12-26T23:33:10.904Z",
+  "notes": "The Preaching Timer is built in, counts up and changes color as you preach. Settings is bigger, with sections on the left. The camera has a full HD view, easier controls and picture options. Transfer lets you pick single Bibles, layouts, songs and more. The Assistant answers how-to questions and connects to Canva. Preaching stage layouts are listed under Stage. Unused API keys were removed.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.37/StageWay-0.53.37-arm64.zip",
-      "sha256": "8f4b3d0157f09d7e07ae446e50b37bde25cbacbaa812f72d80d91aa3246332a9",
-      "sig": "zvBoj5B0snwgUouLx41yXcpaKEKimhHbMjtUCF+c2hCytkuWv9CH7u2DQPICSXkjG8L9V8sOCtzgkcC//tOXAg==",
-      "size": 189399699
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.38/StageWay-0.53.38-arm64.zip",
+      "sha256": "93294e85d27a5c704ca231242de33baa1bef3f1d17ad4124adadee1c438f8da8",
+      "sig": "LoXYLqiQFYncf/KDyNNPElMdG7xtqvS59KQc6bYtt+pWCEscaDb+iSooyEMhDv7m5heoq6wVXPAYzRNmd9TDDw==",
+      "size": 189419862
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.37/StageWay-0.53.37-x64.zip",
-      "sha256": "560a298cb50d95037e87f407804dc4747913763a59b86d60a555e4246e29c234",
-      "sig": "Y0oPAKdzjNXeVAR/wzQNi607qF+gP7KE5lSZtd6wVpaKRF8hTDnTVxUTC0394im5a/qPpUhbQJhBC20PAszDCw==",
-      "size": 196604371
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.38/StageWay-0.53.38-x64.zip",
+      "sha256": "3573f29332a04439a315cae31cc4009e9c55fbe44c7c46267764821d8c263288",
+      "sig": "ZT6R8+uCUm616DGTpZlwHMGVGvcies+vEHW0I6TOKyVKJ9BLWtY9zYka2qj0t0ZkxndCjXa+213sv3ML3zIKCw==",
+      "size": 196624528
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.37/StageWay-0.53.37-x64.exe",
-      "sha256": "149e7ca80e0b548af2f65bfe2a3f022add6c059a4c79147da834736e85aaba31",
-      "sig": "X6HgvYtwBOL2WEMOHneOgJZKYywshZ70JqZP/hRVuCCYK3QHQdiZ6fvwhdfw11G7c25XpAxuEoi9fgtUWp9UAQ==",
-      "size": 169378007
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.38/StageWay-0.53.38-x64.exe",
+      "sha256": "83c66f7f108a463acea5a7b8974623a58de4170eda611301ec4568932c5302e2",
+      "sig": "1vNWbhBF2SguC1bsAi8pXTtFCWxpyF3ulBqOS/jfT9lSCkT6g8ch1FW+XrItWV/fvfU9emrqpdBa0MwJRGhDDA==",
+      "size": 169394192
     }
   }
 }
