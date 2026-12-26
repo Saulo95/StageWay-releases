@@ -1,25 +1,25 @@
 {
-  "version": "0.53.33",
-  "date": "2026-12-26T16:51:58.824Z",
-  "notes": "Preaching: start a sermon with an image before the title. Duplicate any line. New stage layout with preaching notes and media team notes, and both can be added to your own layouts.",
+  "version": "0.53.34",
+  "date": "2026-12-26T17:31:02.908Z",
+  "notes": "Preaching: the title screen is now a line in the outline. Drag it, or use the up and down arrows, to show other things before it. New sermons still start with the title. Printed pages and the handout stay the same.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.33/StageWay-0.53.33-arm64.zip",
-      "sha256": "a76266353024bc1f20fb83d749bab32cccc16af77138968324efd498c71c608a",
-      "sig": "LUAbTMYEoWc6bu4NHYMoaptZBkNW+xf817rdUPJKz9sJggEP3uDKB3DJUknem+6AOSIWHlWmmgNhds6ghRn7Aw==",
-      "size": 189378139
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.34/StageWay-0.53.34-arm64.zip",
+      "sha256": "e0bee32f3757880016c315bdf1628d47acc0dd0f84f417d888d7753dc3372eff",
+      "sig": "lux9YUcUmVdvHzym2q94z85xbuevxunIvx1iGwYfllNqZo4AQWfEDMJno2y4JWmueDXrX26YkA+S20VQ2qbZDQ==",
+      "size": 189386707
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.33/StageWay-0.53.33-x64.zip",
-      "sha256": "230449b49cdfcab5120923262cf63102918b6b467cb267aa96b396f32f828cee",
-      "sig": "55i/nZ2PT3YtHJ8ycATmQf051W+Qm8nJVqLfMDxhjSo73utoyz5agM0OMP7p0E/Ty8/9+HdN6RqUSxJmkyJpCA==",
-      "size": 196582799
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.34/StageWay-0.53.34-x64.zip",
+      "sha256": "8484e3e3eb54817733a9aba46f91183c204f1759b040d374678377be0c1c19a6",
+      "sig": "YpjAvRbWz0ylSFN0yV2o60wEwgG+1ipLft8mafbzez5hYBnDkv+Xn/CRHtuaJgCZRtzqwnhm8Ud3s7LVvy7DBw==",
+      "size": 196591371
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.33/StageWay-0.53.33-x64.exe",
-      "sha256": "558e5f64a49c18160d01116a47023d55a4c368fb63ca642f4e0b670d96c00294",
-      "sig": "Lal6iCKzdlwzE2XLCx6uah5XzAJLNnlVX3K/tob5NMdVU0mhKbTWr09jiq4DeJSWGAWYQ2HorKrP8glG2v/HCA==",
-      "size": 169359249
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.34/StageWay-0.53.34-x64.exe",
+      "sha256": "a62539d208008c81581865fa0274f307506586db3d5a7b86522508e633f73459",
+      "sig": "P+6wWh2UIVndx/Z7SPLCeLlpdaU54KDEnEia9XAV8qxiBW9F2X+uH1C1p6KbTOYYyqrU4kKf+yvcFkzTPYGyBg==",
+      "size": 169367101
     }
   }
 }
