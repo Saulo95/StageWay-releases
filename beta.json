@@ -1,25 +1,25 @@
 {
-  "version": "0.53.41",
-  "date": "2026-12-27T05:08:53.810Z",
-  "notes": "The Browser has quick links for the pages you use most, and can be docked as a small panel so you can keep working while it plays or shows something. The Media player has a Clear button, and one button removes all YouTube videos from the playlist, with undo. Videos that cannot play in the Media player can be opened in the Browser.",
+  "version": "0.53.42",
+  "date": "2026-12-27T06:45:31.851Z",
+  "notes": "Forever slides: choose slides or videos in Settings that always show up under headers like Announcements and Offering, marked with a purple tag. Two welcome videos are included. When slides advance on their own, videos now play to the end before the next slide. In the Library, drag the pictures in a folder into any order, including folders linked to Google Drive, and the order stays when Drive updates.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-arm64.zip",
-      "sha256": "31e919c91dbb869af36a9acf740799252c085aa130e403daa75cc3c3c7445cc8",
-      "sig": "oXmp0akrSUGq4q6P6mxAuAbO7gmQNV+5yiQ9VKnTgQPMCh/mh65hifznoe6lNk5RjSScQLXwM3Y9Jb7FapaSCw==",
-      "size": 189088672
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-arm64.zip",
+      "sha256": "87f3c176f8c71785a6cf890eb35b6cefdbf6c21880e52ec9c19b645895b700f5",
+      "sig": "ZKaaOXFmp4L+5cTpWVkWjyusHhhzrawiG+NVA8qoRsdFxc7jd3veF1aovhKgIWLNO2xqyqhmvoQ04Asi2I1aAw==",
+      "size": 205048436
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-x64.zip",
-      "sha256": "7b6472b48fd89e833119101c84785409f091d043d28184e5da34d650a5251af3",
-      "sig": "R/vUpDBz6RNTHyje7e/0ASDWpMkdaqd1Q0HccDOH0VcGjJ8UgV8u5lJrA/6tJHOzeiWQk0Icx4m57UZ2jgWxAw==",
-      "size": 196293343
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-x64.zip",
+      "sha256": "f5392aad16f6851ba9ebd5592c9e51312a543859ab76e6a0876a853042dfdad1",
+      "sig": "du1psZgGTH3q96vaHGMOmjlgRKIYF9cnbhVVPfPy9G4AEI5DUDt4dlMd926AyyTu5Gscc/H/4SVpLTBsfY2gBw==",
+      "size": 212253103
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-x64.exe",
-      "sha256": "52cc647ecd3968ed0d4a6ea0b8cfdedb500e97c55dfc5d73419716a8d7eff0e8",
-      "sig": "xqjVLtfcpObszV/9LsqimD51tHSrkClo883kMula8DazGZglcblWctsRANXFv0c47aUiR/WSHZu1UwLP2jlcBQ==",
-      "size": 169238482
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-x64.exe",
+      "sha256": "78f1e633dd36aee71f93c0e8e8322f63e0ce84a23018ad2ce7d9b4ed14b38ec3",
+      "sig": "xHmeMvolvNt14MWaVKJsB+AvBjvUGCfUQyMKA5sQ1BBhI5YhQJmnw3sGLr1MqgTaZ/cCgbya7LEywc9vBB6YBA==",
+      "size": 185194334
     }
   }
 }
