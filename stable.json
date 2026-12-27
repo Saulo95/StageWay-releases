@@ -1,25 +1,25 @@
 {
-  "version": "0.53.42",
-  "date": "2026-12-27T06:45:31.851Z",
-  "notes": "Forever slides: choose slides or videos in Settings that always show up under headers like Announcements and Offering, marked with a purple tag. Two welcome videos are included. When slides advance on their own, videos now play to the end before the next slide. In the Library, drag the pictures in a folder into any order, including folders linked to Google Drive, and the order stays when Drive updates.",
+  "version": "0.53.43",
+  "date": "2026-12-27T15:54:12.094Z",
+  "notes": "Preaching has a new Themes button: pick one of six looks for the title, points and verses, change the colors, font and text size, and save it as your own. Pictures and videos stay as they are. The Preaching Timer is always a regular card. Media notes stay where you put them in the outline. The Web Studio button at the top now opens the current sermon, and your own draft is in View, My Own Preaching Draft.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-arm64.zip",
-      "sha256": "87f3c176f8c71785a6cf890eb35b6cefdbf6c21880e52ec9c19b645895b700f5",
-      "sig": "ZKaaOXFmp4L+5cTpWVkWjyusHhhzrawiG+NVA8qoRsdFxc7jd3veF1aovhKgIWLNO2xqyqhmvoQ04Asi2I1aAw==",
-      "size": 205048436
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.43/StageWay-0.53.43-arm64.zip",
+      "sha256": "18901464a151d73126f2033491dded561e95ae014f2bfe1c50c3a62ffd07ce27",
+      "sig": "KtmOLp9+echcd4q3Izb2WZaq6BWZbJdViuo6++N9Z4HGoJiFs14f2wbYkfTpqzCizRCQR/oeKwgPU4xT/v83CA==",
+      "size": 205105402
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-x64.zip",
-      "sha256": "f5392aad16f6851ba9ebd5592c9e51312a543859ab76e6a0876a853042dfdad1",
-      "sig": "du1psZgGTH3q96vaHGMOmjlgRKIYF9cnbhVVPfPy9G4AEI5DUDt4dlMd926AyyTu5Gscc/H/4SVpLTBsfY2gBw==",
-      "size": 212253103
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.43/StageWay-0.53.43-x64.zip",
+      "sha256": "25c9eba394009b6c7ca984b30b4b205c9652c588e5e4f8d9f2999763b2b1906c",
+      "sig": "k91QE2Xo4Fm6XR3nIje5Xxq689RRN1HASz4CqUITR6L1SzRC6TFbK+EoguCJfQvgwRDMKmCjUDDSc/ksQcL8CA==",
+      "size": 212310085
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.42/StageWay-0.53.42-x64.exe",
-      "sha256": "78f1e633dd36aee71f93c0e8e8322f63e0ce84a23018ad2ce7d9b4ed14b38ec3",
-      "sig": "xHmeMvolvNt14MWaVKJsB+AvBjvUGCfUQyMKA5sQ1BBhI5YhQJmnw3sGLr1MqgTaZ/cCgbya7LEywc9vBB6YBA==",
-      "size": 185194334
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.43/StageWay-0.53.43-x64.exe",
+      "sha256": "18ec30361b2fa953dc155d48c5c81cda24621fe0c25c70805d56b343cf73681b",
+      "sig": "hWN5LrsFMx5Uf/90Qv+9Qud9Ri403/J+jJofgdK9s5RaNHrKwEoR8CE5WZAtWQm4q8QWox1gMt/zKwwMkG0BCQ==",
+      "size": 185252425
     }
   }
 }
