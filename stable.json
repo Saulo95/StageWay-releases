@@ -1,25 +1,25 @@
 {
-  "version": "0.53.39",
-  "date": "2026-12-27T00:32:59.169Z",
-  "notes": "Web Studio and Edit sermon have a cleaner look and a Back to StageWay button. The Preaching screen fits more: a condensed outline with small pictures, and the audience and stage previews together on the right. The phone control is redesigned for every iPhone, including the iPhone Duo open or closed, with notes, timers, video pause and a verse search that can show a verse right away. Delete old sermons from the File menu. The Learning Center has new guides and pictures.",
+  "version": "0.53.41",
+  "date": "2026-12-27T05:08:53.810Z",
+  "notes": "The Browser has quick links for the pages you use most, and can be docked as a small panel so you can keep working while it plays or shows something. The Media player has a Clear button, and one button removes all YouTube videos from the playlist, with undo. Videos that cannot play in the Media player can be opened in the Browser.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.39/StageWay-0.53.39-arm64.zip",
-      "sha256": "9244f27a3c9f5d93edbe7b056f0ab2312ae0064ab5de63fcfb55cb0fd08dc262",
-      "sig": "xOqKo7Ex3OCD0GsoqeaxcnwzKFYF57fkr8gUfx00ztdJZhZZq1UVnJWCKws43mDhlVVt/7YWtVPx3ekQUWH8BQ==",
-      "size": 189077334
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-arm64.zip",
+      "sha256": "31e919c91dbb869af36a9acf740799252c085aa130e403daa75cc3c3c7445cc8",
+      "sig": "oXmp0akrSUGq4q6P6mxAuAbO7gmQNV+5yiQ9VKnTgQPMCh/mh65hifznoe6lNk5RjSScQLXwM3Y9Jb7FapaSCw==",
+      "size": 189088672
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.39/StageWay-0.53.39-x64.zip",
-      "sha256": "54553bb0668977da55e528709701c47c394cc75643e000866eb2d085bf72999f",
-      "sig": "HB/p45ovJ3RyBx77IJTs6gWbz3bK9cHPSimkR8vhr05EHBPUPL6Fvdx/d41eGvq/3V75GSQJx/Blio7DHRLUAg==",
-      "size": 196282001
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-x64.zip",
+      "sha256": "7b6472b48fd89e833119101c84785409f091d043d28184e5da34d650a5251af3",
+      "sig": "R/vUpDBz6RNTHyje7e/0ASDWpMkdaqd1Q0HccDOH0VcGjJ8UgV8u5lJrA/6tJHOzeiWQk0Icx4m57UZ2jgWxAw==",
+      "size": 196293343
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.39/StageWay-0.53.39-x64.exe",
-      "sha256": "f6d8427d3f177a79f6a1f41114c5ae0c1c30fd18d8383363e01c656dafba6751",
-      "sig": "ILFbcKGP9Wnt3ZjOqDZ96oRt5x75WwdxpMlN69Jtzs1Ip484euMQhdSPbKk4nuUqqo/KvY9Hive/0xdSBGGjDg==",
-      "size": 169230686
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.41/StageWay-0.53.41-x64.exe",
+      "sha256": "52cc647ecd3968ed0d4a6ea0b8cfdedb500e97c55dfc5d73419716a8d7eff0e8",
+      "sig": "xqjVLtfcpObszV/9LsqimD51tHSrkClo883kMula8DazGZglcblWctsRANXFv0c47aUiR/WSHZu1UwLP2jlcBQ==",
+      "size": 169238482
     }
   }
 }
