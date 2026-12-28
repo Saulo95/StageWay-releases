@@ -1,25 +1,25 @@
 {
-  "version": "0.53.47",
-  "date": "2026-12-28T19:03:15.301Z",
-  "notes": "Macros: pick a header such as Preaching, and StageWay switches the stage and audience layouts when that section goes live, then switches back when you move on. Planning Center: a bigger import window shows every service in the next two weeks and opens on the next one. It uses the songs in your library, and you can create a missing song without leaving. Found images no longer leave crossed-out copies, and importing the same service again asks first. Settings has a Google Drive page that walks you through the setup and connects your library folders. Default layouts has a Start fresh button that keeps only StageWay's own layouts, and you can put the old ones back. The Learning Center has 22 lessons to watch and then try in a practice service that never reaches your screens.",
+  "version": "0.53.48",
+  "date": "2026-12-28T20:10:35.196Z",
+  "notes": "Thirteen motion backgrounds now come with StageWay. Removing one never deletes it, and Add backgrounds folder brings them back or adds a folder of your own. Media cards are smaller, wrap into rows and have a size slider. Macros: export them with their layouts and bring them in on another computer, and choose whether Macros shows in the toolbar. Transfer to Another Computer can now include your backgrounds. Learn is a new toolbar button that opens the lessons in a panel you can dock, with a web link to share with volunteers.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.47/StageWay-0.53.47-arm64.zip",
-      "sha256": "e8a61a6f4ad532c30e99187788281881b21a301d977c2d0dee113a26824bc1aa",
-      "sig": "EkYgTkMwmLcokrgmHIndbK5BVIYRD+vLIayjYKHoXunJXuAoWTI0Fy4mmMDiS9eszRR0Iua8GK+6KZItKJ0nBw==",
-      "size": 205373671
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.48/StageWay-0.53.48-arm64.zip",
+      "sha256": "41463bfc7931777b39239c02fdf6868cfeb5a675fde3636a2b4a3ba54fb53aee",
+      "sig": "MDHfH3IU6h7Er3R4ciMzBOKjJnaKCApaF3xy8ion/8No4wzhBe9jrunULpEaBc3EbxfFgbzKufA3Dcm6NAvxDA==",
+      "size": 265345513
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.47/StageWay-0.53.47-x64.zip",
-      "sha256": "25c5432eac42dde3fc3a452cc465c91355ad519eec120e1ff6bf45b5f7ab6e8a",
-      "sig": "cR5E8TjW1P14ZPE6CefzL77+Etm6jq295Sumv1jb6Wk9nm/mE9jl+jToErTGQYr0R7D5HqfgrV6ExXpqdfi5Ag==",
-      "size": 212578339
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.48/StageWay-0.53.48-x64.zip",
+      "sha256": "df47e1866bae4dbd4ee78cf6cf17a7a48e6a089e1c7e864046405a484d022097",
+      "sig": "tJj830plfFqvSTynNLdgYuT9miOVOeyJu21Qi7FZ8bGsTXw3CZgWJ8zYtr1byQ5M8XbSfNj7JHZi21Ms4j+TBA==",
+      "size": 272550191
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.47/StageWay-0.53.47-x64.exe",
-      "sha256": "603030ec9ac7432816d675fddb69d01015510051ab73e22e65414e7104c020c3",
-      "sig": "FXZ57uqQQO0Hzazwy1EVnzQQKfAjK1y6XzM7iuuZR7HqXm6AxnvZCb1JhQQM7pt3nOHvPmnzAxsQeKZ+ZjHmBw==",
-      "size": 185501312
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.48/StageWay-0.53.48-x64.exe",
+      "sha256": "a4840df242827ac6451feb145e100cf468f6056bc6bc5942a6dbc0f45d1915a1",
+      "sig": "nOjR9ZFWY5cKBdXKY0Wn/voAmtoyGZgS+5MCHa+Siqtg1/DodcvQRXW8db6qizREiG6MAHIRCXQmwS3ZpO99Bg==",
+      "size": 245469442
     }
   }
 }
