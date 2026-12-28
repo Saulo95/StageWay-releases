@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Practice video</title>
+    <style>
+      body { margin: 0; overflow: hidden; background: #000; }
+      img { width: 100vw; height: 100vh; object-fit: cover; animation: drift 24s ease-in-out infinite alternate; }
+      @keyframes drift { to { transform: scale(1.35) translate(-6%, 4%); } }
+    </style>
+  </head>
+  <body>
+    <img alt="" />
+    <script>
+      // Answers the operator window the way YouTube's player page (/yt) does: play, pause, seek, and where it is.
+      const q = new URLSearchParams(location.search)
+      const pic = document.querySelector('img')
+      const family = q.get('v') === 'practicefam'
+      pic.src = family ? 'media/family-night.jpg' : 'media/evening-light.jpg'
+      const length = family ? 40 : 95
+      let at = Number(q.get('t')) || 0
+      let on = q.get('autoplay') !== '0'
+      const show = () => (pic.style.animationPlayState = on ? 'running' : 'paused')
+      show()
+      addEventListener('message', (e) => {
+        const cmd = e.data && e.data.ytcmd
+        if (cmd === 'play') on = true
+        if (cmd === 'pause') on = false
+        if (cmd === 'seek') at = Number(e.data.t) || 0
+        show()
+      })
+      setInterval(() => {
+        if (on) at = (at + 0.25) % length
+        parent.postMessage({ yt: true, type: 'status', t: at, d: length, state: on ? 1 : 2 }, '*')
+      }, 250)
+    </script>
+  </body>
+</html>
