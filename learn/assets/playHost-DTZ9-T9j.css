@@ -1,0 +1,1 @@
+iframe{border:0;flex:1;width:100%}#bar button{white-space:nowrap}#bar nav{gap:4px;display:flex}#bar nav button[aria-pressed=true]{color:#4c2f86;background:#fff;font-weight:600}iframe[hidden]{display:none}@media (width<=760px){#bar{justify-content:space-between;gap:6px;padding:0 8px}#bar span{display:none}#bar button{padding:0 9px;font-size:13px}}
