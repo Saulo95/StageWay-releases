@@ -1,25 +1,25 @@
 {
-  "version": "0.53.50",
-  "date": "2026-12-30T23:55:07.356Z",
-  "notes": "Update",
+  "version": "0.53.51",
+  "date": "2026-12-31T04:07:02.135Z",
+  "notes": "Bibles import with every word, and a blank verse no longer stops a sermon. New lessons for changing and arranging songs. Paste a message with verses into Web Studio to get a sermon.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.50/StageWay-0.53.50-arm64.zip",
-      "sha256": "2d4a0b59bd10b99590e12ed991dcb1ef64b48e2a4adf6eef4480491b454dc012",
-      "sig": "9fiJIxrNCsg/Sk6BgID/9boue+t5+l9oenSO5ksv6KuVZiRrHoyO8B7lcMg12DCFBzG579Ki4/fEZnR48nlWDQ==",
-      "size": 265375451
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.51/StageWay-0.53.51-arm64.zip",
+      "sha256": "f03aeb9e48499ee90bb17bc0d6515c65dd7585335d60b1a8a9e60c429b359878",
+      "sig": "+QGZCFzMJaIpMPL4PPHiXna2VLTIlcRGo5mCB4qVmtCBD6HapE5JTY7AdNw8pfHORzYZQQLC2tEAqWeCOpT3CQ==",
+      "size": 265870659
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.50/StageWay-0.53.50-x64.zip",
-      "sha256": "50cef8ebfd9a4d722d1b4b7a401dbc0a47cd095ee95caa6cd10246e42cab5009",
-      "sig": "geeeVJHAgnhtPuogL5iY4/92hZqFZVwuW9m7jPwOdhJ+txFIaI4w3BinCzBysCsKlJ9ijI55onceSAEX3/QpAA==",
-      "size": 272580123
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.51/StageWay-0.53.51-x64.zip",
+      "sha256": "835c60bea3b11fdab4ecd9766691be1f523651c9df1bead918cde722c0255436",
+      "sig": "37DwN9QSCtl8qfNg3FCD5pZi8DSxaDMbG5GCsFPHfhRdPsgSLgF4wlV4HrtIZwSV2VZeIY/4yiJuuLyWg6o3Dw==",
+      "size": 273075327
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.50/StageWay-0.53.50-x64.exe",
-      "sha256": "22e1badedba9f53256dac7f4e8bdc8056015e7736d8f837dd91f317ce4a50f6d",
-      "sig": "W1+FJbcyxFej8zpldUHJSuMEywdh/nesXfAG22yT7+HdMgONYTsqI1tPZJis4CIoUHmomEU6SlshInZ9EW7IAg==",
-      "size": 245497306
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.51/StageWay-0.53.51-x64.exe",
+      "sha256": "ab33524a5d94913d74eb46dea6da5a7b26cbd6ab66e49333c43fa9610a80f0d7",
+      "sig": "EZQ9pCbCI1fQzSB4qP7hHud7+O26jVcIoo5H7/GGCgwpA7y9LVO/W/W3jy+ShU99y2UB9rl6ko3q630kyiAJDA==",
+      "size": 245986709
     }
   }
 }
