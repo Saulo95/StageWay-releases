@@ -1,25 +1,25 @@
 {
-  "version": "0.53.53",
-  "date": "2026-12-31T18:45:29.043Z",
-  "notes": "Follow the singer catches up on quick slides, understands misheard words better, and has clearer settings. On Windows, Add a Bible now lets you choose the zip file.",
+  "version": "0.53.54",
+  "date": "2026-12-31T20:58:51.998Z",
+  "notes": "Edit songs from the Library. Cloud Library button with an update counter. NDI works on Windows again, and pictures no longer show as sounds. Web Studio has a sermon setup row, a card picker, and a handout that matches the church sheet with adjustable margins.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.53/StageWay-0.53.53-arm64.zip",
-      "sha256": "10bb949bb3a0d761e7b269da052120955a7420c6b5f2a36d27b79e3891294a10",
-      "sig": "o4IgCajdIJnGVbnx7Eh7O403p0ChYMG8CRe+F0zIfQ/2jA/BuoIKKrtyft6yOPjS7o6p5xKd0i8k5EVG00U0BA==",
-      "size": 266140295
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.54/StageWay-0.53.54-arm64.zip",
+      "sha256": "bedbafad3f983e0841faa4e4f2777c4126a0c37de2f62693c1b9746e9c528079",
+      "sig": "5WlEn8mlcAMyd50KYGHlH7xtoEyv2gsf5Y7F6LfH+YR2+lDNEA4v25GZ1BXbRrChOp12IUhvWBE+zirVaRDYAw==",
+      "size": 266124189
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.53/StageWay-0.53.53-x64.zip",
-      "sha256": "53eba522959b088c2671aa98d2add475541412f9d65c629a1d929ccd99546e1e",
-      "sig": "YT2mCbICLnYHWKlx3w5yGEjHiiEh81GEJS5ZBSdRxvVdBh1vLMZ+3eRL1q3sZo1grZ0SP/IIu3UDlWFkjCx4Cw==",
-      "size": 273344965
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.54/StageWay-0.53.54-x64.zip",
+      "sha256": "26bf35d2555b43efbe4b9b86717cbb05278289b5dd2e8dfe75e2d412770786a5",
+      "sig": "i3dHEg1KyMbDAaEegTdJl8bHeZmQ6XRKIh3lrH8AXQvyPmxXqT2CAGEwU+A0dRjCORWSbnbHiaD8GqOzHZXLAQ==",
+      "size": 273330802
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.53/StageWay-0.53.53-x64.exe",
-      "sha256": "d28d8ff876bdf6192a94fba26997ea5479aac43ee86565e7cff772dd865c4c5d",
-      "sig": "8hwTBDNmNrlKJcPs44xY/M5R09EKjHM8GCd8D6e4CJqIsfZrDXjRv5qj1ofpNY1VeTquAEiG+mTdQhNedAltDA==",
-      "size": 246255000
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.54/StageWay-0.53.54-x64.exe",
+      "sha256": "58745cd34ed2fc775a9a3e86516e93af4c3982fe9ca337ec80d5181674c01cba",
+      "sig": "IJO3qVqhzyqwiqZFm4uLsRJ2+3SqYknmLNKQEBSJS3ninWYtDjzHjoAx1rhoHaV4bcKXZnXABTi+VsYjADSVCg==",
+      "size": 254945090
     }
   }
 }
