@@ -1,0 +1,16 @@
+import{F as e,a as t,s as n}from"./preload-helper-BVIyCHtc.js";import{n as r,r as i}from"./preachingExchange-CtRql0Rk.js";import{C as a,a as o,s}from"./start-nuFVRoqn.js";var c={en:`KJV`,es:`RV1909`},l={title:`The Good Shepherd`,titleEs:`El Buen Pastor`,subtitle:`Psalm 23`,subtitleEs:`Salmo 23`,titleNotes:`Welcome the guests. Ask who has ever been lost.`,points:[{id:`sample-1`,kind:`scripture`,text:``,verses:`Psalm 23:1-3`},{id:`sample-2`,kind:`point`,text:`He knows us by __name__`,textEs:`Nos conoce por __nombre__`,notes:`Tell the story about the farm.`},{id:`sample-3`,kind:`scripture`,text:``,verses:`John 10:14`},{id:`sample-4`,kind:`point`,text:`He stays with us in the valley`,textEs:`Está con nosotros en el valle`,notes:`Slow down here.`},{id:`sample-5`,kind:`media`,text:``,mediaNote:`Soft piano from here to the prayer`,attachTo:`sample-4`},{id:`sample-6`,kind:`scripture`,text:``,verses:`Psalm 23:4`},{id:`sample-7`,kind:`point`,text:`He leads us __home__`,textEs:`Nos lleva a __casa__`},{id:`sample-8`,kind:`prayer`,text:`Lord, lead us this week`,textEs:`Señor, guíanos esta semana`}]},u=[[`Blessed Assurance`,[`Verse 1|Blessed assurance, Jesus is mine
+Oh, what a foretaste of glory divine`,`Verse 1|Heir of salvation, purchase of God
+Born of His Spirit, washed in His blood`,`Chorus|This is my story, this is my song
+Praising my Savior all the day long`]],[`Come, Thou Fount`,[`Verse 1|Come, Thou Fount of every blessing
+Tune my heart to sing Thy grace`,`Verse 1|Streams of mercy, never ceasing
+Call for songs of loudest praise`]],[`Doxology`,[`Verse 1|Praise God, from whom all blessings flow
+Praise Him, all creatures here below`,`Verse 1|Praise Him above, ye heavenly host
+Praise Father, Son, and Holy Ghost`]],[`It Is Well with My Soul`,[`Verse 1|When peace, like a river, attendeth my way
+When sorrows like sea billows roll`,`Verse 1|Whatever my lot, Thou hast taught me to say
+It is well, it is well with my soul`,`Chorus|It is well with my soul
+It is well, it is well with my soul`]],[`Noche de Paz`,[`Verso 1|Noche de paz, noche de amor
+Todo duerme en derredor`]],[`Santo, Santo, Santo`,[`Verso 1|¡Santo, santo, santo!
+Señor omnipotente`,`Verso 1|Siempre el labio mío
+Loores te dará`]],[`What a Friend We Have in Jesus`,[`Verse 1|What a friend we have in Jesus
+All our sins and griefs to bear`,`Verse 1|What a privilege to carry
+Everything to God in prayer`]]];function d(e){let r=n(e,`songs`);return u.map(([e,n],i)=>{let a=`sample-song-${i+1}`,o={id:a,kind:`slides`,title:e,slides:n.map((e,t)=>({id:`${a}-${t+1}`,group:e.split(`|`)[0],text:e.split(`|`)[1]}))};return{id:a,folder:`Songs`,updatedAt:Date.now(),media:[],item:r?t(o,r):o}})}var f=e=>e.map(e=>({id:e,name:e,kind:`video`,path:`/practice/${e}`,background:!0,builtIn:e})),p=[`Bloom`,`Canopy`,`Ember-Soft`,`Facet`,`Fjord`,`Halo`,`Iris`,`Midnight`,`Prism`,`Silk`,`Solstice`,`Summit`,`Tide`].map(e=>e+`.mp4`),m=()=>structuredClone(r(l,c).document);async function h(t,n){let r={...s(t),name:`Sunday Morning (sample)`},c=await i(m(),r,t,o,n).catch(()=>m());return a(r,c,r.items.find(e=>e.id===`practice-preaching`),e)}export{m as a,f as i,c as n,h as o,p as r,d as s,l as t};
