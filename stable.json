@@ -1,25 +1,25 @@
 {
-  "version": "0.53.55",
-  "date": "2026-12-31T22:25:25.153Z",
-  "notes": "Web Studio has clearer panels, more color and a letter case button. The handout lets you choose the key verse, add a formatted text box, and save as Excel in the church layout. Help guides are updated.",
+  "version": "0.53.56",
+  "date": "2027-01-01T16:16:01.710Z",
+  "notes": "New: chords over the lyrics on the stage screen, from the charts typed in Planning Center. Change the key for one service, or fix chords in Edit song. Preaching has a slide size slider, a Back to playlist button and fewer buttons. Edit sermon is now Edit preaching, and Settings replaces the Sermon menu. A Try Preaching mode banner shows when you click the sermon in the service list. Cloud Library can get all songs at once. Backgrounds work from the Media bin. Edit song previews no longer turn black. The printed handout can show a date, and there is a new handout guide.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.55/StageWay-0.53.55-arm64.zip",
-      "sha256": "39b47340a337c927df96276957c02cc32e5cafef383e994e55ed6a5c4a3cc25a",
-      "sig": "nLM+lTOWSpT1fcc70QupuOdhrSlMIVLABUcotRML/0/lPcNnCeDD9lz4SjcluyBfTGp8jyRzTTO37mjEmnfvAw==",
-      "size": 266168603
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.56/StageWay-0.53.56-arm64.zip",
+      "sha256": "88c991fe26c223b9f43f1530c6c852ef3105e7eec832f5e68ccedac7e8293595",
+      "sig": "vmGV5UKwDNqPZk54ie353wquNVzOuk4tOxAWxQKXeRoYpo4AknNO/6BVV/izdcxaunf5l2zQYrWyS2tq2QtIBw==",
+      "size": 266236118
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.55/StageWay-0.53.55-x64.zip",
-      "sha256": "ed4e123dc3bfe8519176a11fef31bd7e97441a432fa4f9be69065a2c217ebdec",
-      "sig": "BQkn+JsyMVX1cI92td6KAxD+qS6beq5hVJCY77f07mRBat2dMIKyXAERWZFAptgk8cvanvvJDSaJ3B4Rpwt0AA==",
-      "size": 273375193
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.56/StageWay-0.53.56-x64.zip",
+      "sha256": "7be28a70e95a6582fe747784888a4f746a2f53573317c9d1c0e0e3a117d05dd2",
+      "sig": "EJwkLky1dl3P9iaLFpZSECpu9WFg6Az0eszQzIfAd9Megl68U+HEAfx7OpyDTCi8VYP+Vs4u8Mz7WtXsrMvtDQ==",
+      "size": 273442713
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.55/StageWay-0.53.55-x64.exe",
-      "sha256": "43221156201451558a42834dbc97b89ad990fc9a452ad6068f6f52a407dafd41",
-      "sig": "08+JiMwW4kdYhvt2h3deL42NrOG0Y/2VFYBNmsP4EkTH7DLbpUDScukm0ddnNREnofpSnzkEWNjLdrxfQ0WQCQ==",
-      "size": 254989195
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.56/StageWay-0.53.56-x64.exe",
+      "sha256": "234cb471e9ba33ba83d9a19bf073e8e94306bf0cd29daab07f068697877fe79c",
+      "sig": "kLLbrYlB9axcAhqwd99jUL8NUMJDmd8rkr7rdyym/g8OX6mLOBVKGjqJnm9bk3QKHFqBKPB4pBId2TGhbdvMDA==",
+      "size": 255060564
     }
   }
 }
