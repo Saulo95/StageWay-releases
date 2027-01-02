@@ -1,25 +1,25 @@
 {
-  "version": "0.53.58",
-  "date": "2027-01-01T18:50:12.343Z",
-  "notes": "Chords: in Edit song, Chords only adds a slide for an intro or an instrumental where the band sees the chords and the audience sees only the background. One word can now hold two chords for a quick change. Fixed intro chords that could go missing from a Planning Center chart. Edit song can delete several picked slides or lines at once, and Undo brings them back. In the handout options, Bible Gateway opens in a small window that stays in front while you paste the key verse. The chords guide now covers the Back to key button.",
+  "version": "0.53.59",
+  "date": "2027-01-02T05:28:39.121Z",
+  "notes": "Edit song is bigger and simpler: type right on the slides, with the order at the top and each part below it. Split here makes two slides where your cursor is. Each song can have one main arrangement that every new service uses, whatever order Planning Center has: click Use in every service in Edit song, or set the order in the Library. Refrain is a ready-made part name. Chords you type on their own slide replace the Play first line on the next one, and there is a button to remove it. Words moved into a new part stay in the order after a sync. Fixed Paste lyrics getting stuck when the order had a chords-only part.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.58/StageWay-0.53.58-arm64.zip",
-      "sha256": "3dd455e7f711030815a46f95b761806efa09a6a08db3b1503287a6343a5b7c39",
-      "sig": "bf1aljqZokDnbul+ROmh2FYsEOzLkLYYKXtErO6XKdoxh3wcQxgHzxXrmB0V1XsQPEYpz9+Q6T1Uhev+SBAXCQ==",
-      "size": 266131710
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.59/StageWay-0.53.59-arm64.zip",
+      "sha256": "b60a21086766b1cda37786a4c2a8f2720dbfdc869f665487acf462000906b48a",
+      "sig": "1fsKhbQCHzmOt5gSfv5LV8nzkh7cUgOtg//7WwOOyTvobTDZd5/i9jLDckUTcW7zOxxwKhYM12JXWw/9WjzHBQ==",
+      "size": 266379983
     },
     "x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.58/StageWay-0.53.58-x64.zip",
-      "sha256": "cc8caed98f505733c1c5c9bcd5068a818f09de3971a5d455155079490e32a889",
-      "sig": "zh8OgyGwkrvCqKjMq9FZt0k5s+Q+zO3+AqQUH8ZnfSSZJDXJCNms3WotjkCmsd68eNOgSQibGIjyLpiBwy3PAg==",
-      "size": 273338322
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.59/StageWay-0.53.59-x64.zip",
+      "sha256": "142fdcf951b77af06b24e77ec1c706880e32be99e0e8899ac2af2c9984ed470c",
+      "sig": "nYePfKMdPIb1FpmlEYDvlKZwoGPEz7MvsOrbQjBkjL9LtHaRxOSWQzHx7CbsXcrGJZrbKlgAcz0zUNCRU6CoBQ==",
+      "size": 273586568
     },
     "win32-x64": {
-      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.58/StageWay-0.53.58-x64.exe",
-      "sha256": "56a30e976fff228f00b6dfd3334f8596315cee4cab94e9b41d7a8821e2dc28eb",
-      "sig": "4BQwbtuKu/P73GZdB+UKDqkgUOJdqpS0F5EZe9x1f4SAoNDkf5wPnymwp+NxfGhZT1Awaievi4iNWwzohtPkDQ==",
-      "size": 254951446
+      "url": "https://github.com/Saulo95/StageWay-releases/releases/download/v0.53.59/StageWay-0.53.59-x64.exe",
+      "sha256": "82fa49d149845682bab034f929d0887854f22878497c0a5fda54c04fb495333b",
+      "sig": "bkMRfDJ6rnDNJ8P1Nt1v16AVW5zSiZsINuRY0qBBgA9lbh15/NgOfh9YLeuh55EYVKiTKbE0FlnZviSfnoViCw==",
+      "size": 255200309
     }
   }
 }
